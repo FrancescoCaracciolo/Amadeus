@@ -263,7 +263,7 @@ If you want to run models locally, use Ollama. If you don't want to run them loc
 - Groq
 - Gemini
 
-You can find a good list [here](https://github.com/cheahjs/free-llm-api-resources).
+You can find a good list [here](https://github.com/mnfst/awesome-free-llm-apis).
 
 If you are willing to pay, I also suggest to use Openrouter.
 
